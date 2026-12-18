@@ -10,19 +10,19 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @tomaitoto | API | Pascal Chen |
+| @LOGIN_API | API | <nom prénom> |
 
 ### Rôle 2 — Worker
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @Antoinegse | Worker | Antoine Gosse |
+| @LOGIN_WORKER | Worker | <nom prénom> |
 
 ### Rôle 3 — Plateforme
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LGUN33 | Plateforme | Louis Gun |
+| @LOGIN_INFRA | Plateforme | <nom prénom> |
 
 ### Rôle 4 — CI & Ops
 
