@@ -22,7 +22,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @LGUN33 | Plateforme | Louis Gun |
 
 ### Rôle 4 — CI & Ops
 
