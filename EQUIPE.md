@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @tomaitoto | API | Pascal Chen |
 
 ### Rôle 2 — Worker
 
