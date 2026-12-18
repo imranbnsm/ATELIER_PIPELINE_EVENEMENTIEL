@@ -27,7 +27,7 @@
 ### Rôle 4 — CI & Ops
 
 | Login GitHub | Rôle(s) | Prénom Nom |
-| imranbnsm | CI & OPS | Imran Benessam |
+| @imranbnsm | CI & OPS | Imran Benessam |
 
 <!--
 Règles :
